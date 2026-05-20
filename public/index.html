@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Baby Shower de Gabriel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Nunito+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">Baby Shower</p>
+          <h1 id="page-title">Gabriel</h1>
+          <p class="blessing">
+            Tú eres mi esperanza, Señor;<br />
+            desde el vientre de mi madre me sostuviste<br />
+            Salmo 71: 5-6
+          </p>
+          <div class="event-details" aria-label="Detalles del evento">
+            <span>07/06/2026</span>
+            <span>3:00 p.m.</span>
+            <a
+              class="location-button"
+              href="https://maps.app.goo.gl/UKBbN1bjsXWFo5A69"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Conjunto Residencial Alameda
+            </a>
+          </div>
+          <p class="invitation-message">
+            Con mucha alegría quiero invitarte a celebrar<br />
+            la dulce espera de mi Amado Gabriel
+          </p>
+        </div>
+        <figure class="invitation-frame" aria-label="Invitación de Baby Shower de Gabriel">
+          <img src="/assets/invitacion-gabriel.jpeg" alt="Invitación Baby Shower de Gabriel" />
+        </figure>
+      </section>
+
+      <section class="registry" aria-labelledby="registry-title">
+        <div class="registry-header">
+          <div>
+            <p class="eyebrow">Lista de regalos</p>
+
+          </div>
+        </div>
+
+        <div class="status-bar" id="status-bar" role="status" aria-live="polite"></div>
+        <div class="gift-grid" id="gift-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p>Todos los regalos disponibles ya fueron separados.</p>
+        </div>
+      </section>
+    </main>
+
+    <template id="gift-card-template">
+      <article class="gift-card">
+        <div class="gift-card-main">
+          <span class="quantity-pill"></span>
+          <h3></h3>
+        </div>
+        <div class="gift-actions">
+          <a class="reference-link" target="_blank" rel="noreferrer">Ver referencia</a>
+          <button class="reserve-button" type="button">Separar</button>
+        </div>
+        <form class="confirm-form" hidden>
+          <label>
+            Tu nombre
+            <input class="guest-name-input" name="guestName" autocomplete="name" required maxlength="80" />
+          </label>
+          <button class="confirm-button" type="submit">Confirmar</button>
+        </form>
+      </article>
+    </template>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
